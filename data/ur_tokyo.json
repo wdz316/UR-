@@ -4,6 +4,25 @@
   "ward": "中央区",
   "area_group": "都心",
   "address": "中央区晴海3-6-8",
+  "rent": 329000,
+  "kyoekihi": 5000,
+  "madori": "2LDK",
+  "area": 79.0,
+  "floor": 36,
+  "walk": 5,
+  "line": "",
+  "station": "",
+  "lat": 35.65572982185389,
+  "lng": 139.779012917345,
+  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7100_room.html?JKSS=000003603",
+  "room": "3603号室",
+  "updated": "2026-12-24"
+ },
+ {
+  "danchi": "ベイシティ晴海スカイリンクタワー",
+  "ward": "中央区",
+  "area_group": "都心",
+  "address": "中央区晴海3-6-8",
   "rent": 251200,
   "kyoekihi": 5000,
   "madori": "1K",
@@ -16,26 +35,26 @@
   "lng": 139.779012917345,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7100_room.html?JKSS=000004808",
   "room": "4808号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "豊洲四丁目",
   "ward": "江東区",
   "area_group": "城東",
   "address": "江東区豊洲4-10",
-  "rent": 179800,
+  "rent": 167500,
   "kyoekihi": 6700,
   "madori": "1LDK",
-  "area": 60.0,
-  "floor": 9,
+  "area": 54.0,
+  "floor": 5,
   "walk": 7,
   "line": "東京メトロ有楽町線",
   "station": "豊洲駅",
   "lat": 35.653785973451114,
   "lng": 139.80123338368332,
-  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000040902",
-  "room": "4号棟902号室",
-  "updated": "2026-12-23"
+  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000010504",
+  "room": "1号棟504号室",
+  "updated": "2026-12-24"
  },
  {
   "danchi": "江北六丁目",
@@ -54,7 +73,7 @@
   "lng": 139.76984124436416,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2160_room.html?JKSS=027006101",
   "room": "27-6号棟101号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ハートアイランド新田三番街",
@@ -73,7 +92,7 @@
   "lng": 139.74761530090692,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6980_room.html?JKSS=000210910",
   "room": "21号棟910号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "エステート一之江（エステート松江）",
@@ -92,7 +111,26 @@
   "lng": 139.87566991960833,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010211",
   "room": "1号棟211号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
+ },
+ {
+  "danchi": "中目黒アトラスタワー",
+  "ward": "目黒区",
+  "area_group": "城南",
+  "address": "目黒区上目黒1-26-1",
+  "rent": 294100,
+  "kyoekihi": 12200,
+  "madori": "1K",
+  "area": 50.0,
+  "floor": 20,
+  "walk": 2,
+  "line": "東急東横線・東京メトロ日比谷線",
+  "station": "中目黒駅",
+  "lat": 35.64378528199778,
+  "lng": 139.70040888423583,
+  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7090_room.html?JKSS=000002003",
+  "room": "2003号室",
+  "updated": "2026-12-24"
  },
  {
   "danchi": "スクエアー世田谷桜丘",
@@ -111,7 +149,26 @@
   "lng": 139.63097020666083,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5590_room.html?JKSS=000000114",
   "room": "114号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
+ },
+ {
+  "danchi": "芦花公園",
+  "ward": "世田谷区",
+  "area_group": "城南",
+  "address": "世田谷区南烏山2-30",
+  "rent": 170300,
+  "kyoekihi": 6300,
+  "madori": "1LDK",
+  "area": 53.0,
+  "floor": 1,
+  "walk": 5,
+  "line": "京王線",
+  "station": "芦花公園駅",
+  "lat": 35.66822547243889,
+  "lng": 139.6065266667875,
+  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6710_room.html?JKSS=000180103",
+  "room": "18号棟103号室",
+  "updated": "2026-12-24"
  },
  {
   "danchi": "光が丘パークタウン 公園南",
@@ -130,7 +187,7 @@
   "lng": 139.62707623125084,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010807",
   "room": "1号棟807号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "光が丘パークタウン 公園南",
@@ -149,7 +206,7 @@
   "lng": 139.62707623125084,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010906",
   "room": "1号棟906号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "光が丘パークタウン 大通り南",
@@ -168,7 +225,7 @@
   "lng": 139.62485434703083,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3780_room.html?JKSS=708012507",
   "room": "7-8-1号棟2507号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "パークサイド石神井",
@@ -187,7 +244,7 @@
   "lng": 139.59124679438833,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000060404",
   "room": "6号棟404号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ヴァンガードタワー",
@@ -206,7 +263,7 @@
   "lng": 139.72012544033834,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7020_room.html?JKSS=000003808",
   "room": "3808号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "豊島五丁目",
@@ -225,7 +282,7 @@
   "lng": 139.7515101752125,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000050503",
   "room": "5号棟503号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "高島平",
@@ -244,7 +301,7 @@
   "lng": 139.66262765764418,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040520",
   "room": "2-28-4号棟520号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "高島平",
@@ -263,7 +320,7 @@
   "lng": 139.66262765764418,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318",
   "room": "2-33-2号棟318号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "高島平",
@@ -282,7 +339,26 @@
   "lng": 139.66262765764418,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020618",
   "room": "2-33-2号棟618号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
+ },
+ {
+  "danchi": "高島平",
+  "ward": "板橋区",
+  "area_group": "城北",
+  "address": "板橋区高島平2ほか",
+  "rent": 94500,
+  "kyoekihi": 4200,
+  "madori": "2DK",
+  "area": 46.0,
+  "floor": 10,
+  "walk": 2,
+  "line": "都営三田線",
+  "station": "高島平駅",
+  "lat": 35.786824878015,
+  "lng": 139.66262765764418,
+  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011",
+  "room": "2-33-5号棟1011号室",
+  "updated": "2026-12-24"
  },
  {
   "danchi": "グリーンプラザ加賀",
@@ -301,7 +377,7 @@
   "lng": 139.7159580710375,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4030_room.html?JKSS=000000402",
   "room": "402号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "館ヶ丘",
@@ -320,7 +396,7 @@
   "lng": 139.28877714532416,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=001080509",
   "room": "1-8号棟509号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "館ヶ丘",
@@ -339,7 +415,7 @@
   "lng": 139.28877714532416,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=001090504",
   "room": "1-9号棟504号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "館ヶ丘",
@@ -358,7 +434,7 @@
   "lng": 139.28877714532416,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=001100402",
   "room": "1-10号棟402号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン　松が谷",
@@ -377,7 +453,7 @@
   "lng": 139.41876619627416,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2720_room.html?JKSS=027010303",
   "room": "27-1号棟303号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン　松が谷",
@@ -396,7 +472,7 @@
   "lng": 139.41876619627416,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2720_room.html?JKSS=030050506",
   "room": "30-5号棟506号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "八王子パークヒル 宇津木台",
@@ -415,7 +491,7 @@
   "lng": 139.357722,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4080_room.html?JKSS=002010501",
   "room": "1号棟501号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "八王子パークヒル 宇津木台",
@@ -434,7 +510,7 @@
   "lng": 139.357722,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4080_room.html?JKSS=002010507",
   "room": "1号棟507号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 コリナス長池",
@@ -453,7 +529,7 @@
   "lng": 139.40182350423666,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=012030603",
   "room": "12-3号棟603号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 コリナス長池",
@@ -472,7 +548,7 @@
   "lng": 139.40182350423666,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=012040201",
   "room": "12-4号棟201号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 コリナス長池",
@@ -491,7 +567,7 @@
   "lng": 139.40182350423666,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=013020401",
   "room": "13-2号棟401号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 コリナス長池",
@@ -510,7 +586,7 @@
   "lng": 139.40182350423666,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=013030409",
   "room": "13-3号棟409号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 コリナス長池",
@@ -529,7 +605,7 @@
   "lng": 139.40182350423666,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=013040402",
   "room": "13-4号棟402号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 コリナス長池",
@@ -548,7 +624,7 @@
   "lng": 139.40182350423666,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=216020602",
   "room": "2-16-2号棟602号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 コリナス長池",
@@ -567,7 +643,7 @@
   "lng": 139.40182350423666,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=216021403",
   "room": "2-16-2号棟1403号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 コリナス長池",
@@ -586,7 +662,7 @@
   "lng": 139.40182350423666,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=216030402",
   "room": "2-16-3号棟402号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 蓮生寺公園通り二番街",
@@ -605,7 +681,7 @@
   "lng": 139.3954352354175,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5080_room.html?JKSS=000030303",
   "room": "3号棟303号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 蓮生寺公園通り二番街",
@@ -624,7 +700,7 @@
   "lng": 139.3954352354175,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5080_room.html?JKSS=000030403",
   "room": "3号棟403号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン ライブ長池 蓮生寺公園通り二番街",
@@ -643,7 +719,7 @@
   "lng": 139.3954352354175,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5080_room.html?JKSS=000030501",
   "room": "3号棟501号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 南大沢絹の道一番街",
@@ -662,7 +738,7 @@
   "lng": 139.3665491675625,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5800_room.html?JKSS=000040506",
   "room": "4号棟506号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "立川幸町",
@@ -681,26 +757,26 @@
   "lng": 139.42931645050584,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000020204",
   "room": "20号棟204号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "立川幸町",
   "ward": "立川市",
   "area_group": "多摩",
   "address": "立川市幸町4-52-1",
-  "rent": 59700,
-  "kyoekihi": 2950,
-  "madori": "2DK",
-  "area": 41.0,
-  "floor": 4,
+  "rent": 89500,
+  "kyoekihi": 3400,
+  "madori": "1LDK",
+  "area": 54.0,
+  "floor": 7,
   "walk": 15,
   "line": "多摩都市モノレール「玉川上水」駅 徒歩15～21分 西武拝島線",
   "station": "東大和市駅",
   "lat": 35.72710496814334,
   "lng": 139.42931645050584,
-  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000025401",
-  "room": "25号棟401号室",
-  "updated": "2026-12-23"
+  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000026707",
+  "room": "26号棟707号室",
+  "updated": "2026-12-24"
  },
  {
   "danchi": "立川一番町東",
@@ -719,7 +795,7 @@
   "lng": 139.377375961605,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3670_room.html?JKSS=000310001",
   "room": "31号棟1号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "サンヴァリエ桜堤",
@@ -738,7 +814,7 @@
   "lng": 139.5376416954825,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5970_room.html?JKSS=000060205",
   "room": "6号棟205号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "サンヴァリエ桜堤",
@@ -757,7 +833,7 @@
   "lng": 139.5376416954825,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5970_room.html?JKSS=000240406",
   "room": "24号棟406号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "新川・島屋敷通り",
@@ -776,7 +852,7 @@
   "lng": 139.57347361328166,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5360_room.html?JKSS=000120603",
   "room": "12号棟603号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "新川・島屋敷通り",
@@ -795,7 +871,7 @@
   "lng": 139.57347361328166,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5360_room.html?JKSS=000160805",
   "room": "16号棟805号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "コンフォール東中神",
@@ -814,7 +890,7 @@
   "lng": 139.38658326441757,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7230_room.html?JKSS=000020302",
   "room": "2号棟302号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "神代",
@@ -833,7 +909,7 @@
   "lng": 139.57680765451335,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1320_room.html?JKSS=000010301",
   "room": "10号棟301号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "神代",
@@ -852,7 +928,7 @@
   "lng": 139.57680765451335,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1320_room.html?JKSS=000018404",
   "room": "18号棟404号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "鶴川",
@@ -871,7 +947,7 @@
   "lng": 139.4682206,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1630_room.html?JKSS=000105502",
   "room": "1-5号棟502号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -890,7 +966,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000203405",
   "room": "2-3号棟405号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -909,7 +985,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000207106",
   "room": "2-7号棟106号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -928,7 +1004,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000305403",
   "room": "3-5号棟403号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -947,7 +1023,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000408505",
   "room": "4-8号棟505号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -966,7 +1042,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000603205",
   "room": "6-3号棟205号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -985,7 +1061,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000606302",
   "room": "6-6号棟302号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -1004,7 +1080,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000606405",
   "room": "6-6号棟405号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -1023,7 +1099,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000714301",
   "room": "7-14号棟301号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "町田山崎",
@@ -1042,7 +1118,7 @@
   "lng": 139.4348788212675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000718402",
   "room": "7-18号棟402号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "藤の台",
@@ -1061,7 +1137,7 @@
   "lng": 139.45209956214916,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=001003305",
   "room": "1-3号棟305号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "藤の台",
@@ -1080,7 +1156,7 @@
   "lng": 139.45209956214916,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=001004301",
   "room": "1-4号棟301号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "藤の台",
@@ -1099,7 +1175,7 @@
   "lng": 139.45209956214916,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=001033103",
   "room": "1-33号棟103号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "藤の台",
@@ -1118,7 +1194,7 @@
   "lng": 139.45209956214916,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=003026501",
   "room": "3-26号棟501号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "小平",
@@ -1137,7 +1213,7 @@
   "lng": 139.4887562142675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1290_room.html?JKSS=000105501",
   "room": "1-5号棟501号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "シティハイツ日野旭が丘",
@@ -1156,7 +1232,7 @@
   "lng": 139.36765816584582,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4360_room.html?JKSS=000030308",
   "room": "3号棟308号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "シティハイツ日野旭が丘",
@@ -1175,7 +1251,7 @@
   "lng": 139.36765816584582,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4360_room.html?JKSS=000041111",
   "room": "4号棟1111号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩平の森",
@@ -1194,7 +1270,7 @@
   "lng": 139.38154549213417,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6510_room.html?JKSS=002070102",
   "room": "2-7号棟102号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "富士見台",
@@ -1213,7 +1289,7 @@
   "lng": 139.4582021219125,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3850_room.html?JKSS=000020503",
   "room": "2号棟503号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "富士見台",
@@ -1232,7 +1308,7 @@
   "lng": 139.4582021219125,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3850_room.html?JKSS=000080304",
   "room": "8号棟304号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "富士見台",
@@ -1251,7 +1327,7 @@
   "lng": 139.4582021219125,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3850_room.html?JKSS=000080403",
   "room": "8号棟403号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "国立富士見台",
@@ -1270,7 +1346,7 @@
   "lng": 139.44792798549668,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000124106",
   "room": "1-24号棟106号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "国立富士見台",
@@ -1289,7 +1365,7 @@
   "lng": 139.44792798549668,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000126302",
   "room": "1-26号棟302号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "国立富士見台",
@@ -1308,7 +1384,7 @@
   "lng": 139.44792798549668,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000126507",
   "room": "1-26号棟507号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "国立富士見台（36号棟）",
@@ -1327,7 +1403,7 @@
   "lng": 139.45209422941417,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1351_room.html?JKSS=001360502",
   "room": "1-36号棟502号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "いちょう並木国立",
@@ -1346,7 +1422,7 @@
   "lng": 139.42876214318417,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5770_room.html?JKSS=000060408",
   "room": "6号棟408号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "福生",
@@ -1365,7 +1441,7 @@
   "lng": 139.32904689778667,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2520_room.html?JKSS=000020506",
   "room": "2号棟506号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "福生",
@@ -1384,7 +1460,7 @@
   "lng": 139.32904689778667,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2520_room.html?JKSS=000160402",
   "room": "16号棟402号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "清瀬旭が丘",
@@ -1403,7 +1479,7 @@
   "lng": 139.5381932916675,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1580_room.html?JKSS=000247502",
   "room": "2-4-7号棟502号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "滝山東",
@@ -1422,7 +1498,7 @@
   "lng": 139.507364628905,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4110_room.html?JKSS=001020401",
   "room": "1-2号棟401号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "グリーンヒルズ東久留米",
@@ -1441,7 +1517,7 @@
   "lng": 139.541805138765,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6880_room.html?JKSS=000060801",
   "room": "6号棟801号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "エステート大南公園",
@@ -1460,7 +1536,7 @@
   "lng": 139.40931777886917,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4130_room.html?JKSS=000070501",
   "room": "7号棟501号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "エステート大南公園",
@@ -1479,7 +1555,7 @@
   "lng": 139.40931777886917,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4130_room.html?JKSS=000080502",
   "room": "8号棟502号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "エステート大南公園",
@@ -1498,7 +1574,7 @@
   "lng": 139.40931777886917,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4130_room.html?JKSS=000120405",
   "room": "12号棟405号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "百草",
@@ -1517,7 +1593,7 @@
   "lng": 139.41904308138,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=000090408",
   "room": "9号棟408号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "百草",
@@ -1536,7 +1612,7 @@
   "lng": 139.41904308138,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=103030312",
   "room": "1-3-3号棟312号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "百草",
@@ -1555,7 +1631,7 @@
   "lng": 139.41904308138,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=105040804",
   "room": "1-5-4号棟804号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "百草",
@@ -1574,7 +1650,7 @@
   "lng": 139.41904308138,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=206040401",
   "room": "2-6-4号棟401号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 諏訪（グリーンメゾン諏訪－２）",
@@ -1593,7 +1669,7 @@
   "lng": 139.45098589612417,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2060_room.html?JKSS=305010406",
   "room": "3-5-1号棟406号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 諏訪（グリーンメゾン諏訪－２）",
@@ -1612,45 +1688,7 @@
   "lng": 139.45098589612417,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2060_room.html?JKSS=305010804",
   "room": "3-5-1号棟804号室",
-  "updated": "2026-12-23"
- },
- {
-  "danchi": "多摩ニュータウン 永山（永山二丁目）",
-  "ward": "多摩市",
-  "area_group": "多摩",
-  "address": "多摩市永山3ほか",
-  "rent": 80400,
-  "kyoekihi": 3550,
-  "madori": "2LDK",
-  "area": 56.0,
-  "floor": 3,
-  "walk": 9,
-  "line": "京王相模原線",
-  "station": "京王永山駅",
-  "lat": 35.626282690600554,
-  "lng": 139.44487535644083,
-  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=030306305",
-  "room": "3-3-6号棟305号室",
-  "updated": "2026-12-23"
- },
- {
-  "danchi": "多摩ニュータウン 永山（永山二丁目）",
-  "ward": "多摩市",
-  "area_group": "多摩",
-  "address": "多摩市永山3ほか",
-  "rent": 80400,
-  "kyoekihi": 3550,
-  "madori": "3DK",
-  "area": 56.0,
-  "floor": 3,
-  "walk": 9,
-  "line": "京王相模原線",
-  "station": "京王永山駅",
-  "lat": 35.626282690600554,
-  "lng": 139.44487535644083,
-  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=030309304",
-  "room": "3-3-9号棟304号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 永山（永山二丁目）",
@@ -1669,7 +1707,7 @@
   "lng": 139.44487535644083,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=030313303",
   "room": "3-3-13号棟303号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 永山（永山二丁目）",
@@ -1688,7 +1726,7 @@
   "lng": 139.44487535644083,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=030313402",
   "room": "3-3-13号棟402号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 永山（永山二丁目）",
@@ -1707,7 +1745,7 @@
   "lng": 139.44487535644083,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=040212302",
   "room": "4-2-12号棟302号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 永山（永山二丁目）",
@@ -1726,45 +1764,7 @@
   "lng": 139.44487535644083,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=040225305",
   "room": "4-2-25号棟305号室",
-  "updated": "2026-12-23"
- },
- {
-  "danchi": "多摩ニュータウン 永山（永山二丁目）",
-  "ward": "多摩市",
-  "area_group": "多摩",
-  "address": "多摩市永山3ほか",
-  "rent": 90300,
-  "kyoekihi": 3550,
-  "madori": "3DK",
-  "area": 58.0,
-  "floor": 2,
-  "walk": 9,
-  "line": "京王相模原線",
-  "station": "京王永山駅",
-  "lat": 35.626282690600554,
-  "lng": 139.44487535644083,
-  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=040408204",
-  "room": "4-4-8号棟204号室",
-  "updated": "2026-12-23"
- },
- {
-  "danchi": "多摩ニュータウン 永山（永山二丁目）",
-  "ward": "多摩市",
-  "area_group": "多摩",
-  "address": "多摩市永山3ほか",
-  "rent": 76400,
-  "kyoekihi": 3550,
-  "madori": "3DK",
-  "area": 57.0,
-  "floor": 5,
-  "walk": 9,
-  "line": "京王相模原線",
-  "station": "京王永山駅",
-  "lat": 35.626282690600554,
-  "lng": 139.44487535644083,
-  "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=040409509",
-  "room": "4-4-9号棟509号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 豊ヶ丘（グリーンメゾン豊ヶ丘－６）",
@@ -1783,7 +1783,7 @@
   "lng": 139.43487641706082,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2710_room.html?JKSS=402020802",
   "room": "4-2-2号棟802号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 豊ヶ丘（グリーンメゾン豊ヶ丘－６）",
@@ -1802,7 +1802,7 @@
   "lng": 139.43487641706082,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2710_room.html?JKSS=602020601",
   "room": "6-2-2号棟601号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 豊ヶ丘（グリーンメゾン豊ヶ丘－６）",
@@ -1821,7 +1821,7 @@
   "lng": 139.43487641706082,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2710_room.html?JKSS=603020504",
   "room": "6-3-2号棟504号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン 豊ヶ丘（グリーンメゾン豊ヶ丘－６）",
@@ -1840,7 +1840,7 @@
   "lng": 139.43487641706082,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2710_room.html?JKSS=603030301",
   "room": "6-3-3号棟301号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "多摩ニュータウン メゾン聖ヶ丘－１",
@@ -1859,7 +1859,7 @@
   "lng": 139.4559850333175,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4070_room.html?JKSS=000020403",
   "room": "2号棟403号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "羽村",
@@ -1878,7 +1878,7 @@
   "lng": 139.32626767541,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000060505",
   "room": "6号棟505号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "羽村",
@@ -1897,7 +1897,7 @@
   "lng": 139.32626767541,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000090306",
   "room": "9号棟306号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "羽村",
@@ -1916,7 +1916,7 @@
   "lng": 139.32626767541,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000160401",
   "room": "16号棟401号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "羽村",
@@ -1935,7 +1935,7 @@
   "lng": 139.32626767541,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000220301",
   "room": "22号棟301号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "新柳沢",
@@ -1954,7 +1954,7 @@
   "lng": 139.55402854560833,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4900_room.html?JKSS=000120204",
   "room": "12号棟204号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "プロムナード東伏見",
@@ -1973,7 +1973,7 @@
   "lng": 139.56013857375834,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5490_room.html?JKSS=000800407",
   "room": "80号棟407号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "グリーンプラザひばりが丘南",
@@ -1992,7 +1992,7 @@
   "lng": 139.54375070056582,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6320_room.html?JKSS=000010819",
   "room": "1号棟819号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2011,7 +2011,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=003010201",
   "room": "3-1号棟201号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2030,7 +2030,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=003010406",
   "room": "3-1号棟406号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2049,7 +2049,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=003020307",
   "room": "3-2号棟307号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2068,7 +2068,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=003030405",
   "room": "3-3号棟405号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2087,7 +2087,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=003030803",
   "room": "3-3号棟803号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2106,7 +2106,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=003040707",
   "room": "3-4号棟707号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2125,7 +2125,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=003050703",
   "room": "3-5号棟703号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2144,7 +2144,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=005030503",
   "room": "5-3号棟503号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2163,7 +2163,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=006050203",
   "room": "6-5号棟203号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2182,7 +2182,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=006050401",
   "room": "6-5号棟401号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2201,7 +2201,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=006060602",
   "room": "6-6号棟602号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2220,7 +2220,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=008020503",
   "room": "8-2号棟503号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2239,7 +2239,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=008030203",
   "room": "8-3号棟203号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2258,7 +2258,7 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=008040101",
   "room": "8-4号棟101号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "danchi": "ひばりが丘パークヒルズ",
@@ -2277,6 +2277,6 @@
   "lng": 139.5365288351225,
   "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=008040305",
   "room": "8-4号棟305号室",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  }
 ]
